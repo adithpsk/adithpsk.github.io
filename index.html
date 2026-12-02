@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>wsg</title>
+  <style>
+    h1 {colour:tomato;}
+    body{background:lightblue}
+    body {
+        font-family: system-ui, sans-serif;
+      margin: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <h1> Adith </h1>
+  <p> Hi</p>
+  <button> press this </button>
+
+  <p> I'm a J1 student in NY :)</p>
+  <p> hello hello hello hello hello hello hello hello hello hello hello hello hello </p>
+  <ul> 
+    <li>balling</li>
+    <li>playing piano</li>
+    <li> watching movies</li>
+  </ul>
+<a href="https://www.youtube.com">My favourite videos</a>
+  <p> 💀 </p>
+  <!-- HTML goes here. It decides what's on the page. --> 
+
+
+  <script>
+    // JavaScript goes here. It makes things happen.
+
+    const button = document.querySelector("button");
+
+let islightBlue = true;
+
+button.addEventListener("click", () => {
+    if (islightBlue) {
+        document.body.style.backgroundColor = "pink";
+    } else {
+        document.body.style.backgroundColor = "lightblue";
+    }
+
+    islightBlue = !islightBlue;
+});
+
+  </script>
+</body>
+  
+</html>
