@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not Imposter · Team 4 | Our Learning Journey</title>
+<meta name="description" content="Ten days of introductory computer science sessions, a shared challenge, and five individual reflections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf4fc;--ink:#0c2a4a;--mut:#4a6785;--blue:#2b7bbf;--mint:#7cc4ee;--line:#c4dbef;--card:#fff;--ease:cubic-bezier(.22,1,.36,1);--onblue:#fff;--glass:linear-gradient(135deg,rgba(255,255,255,.5),rgba(255,255,255,.2));--grit:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 .3'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23n)'/%3E%3C/svg%3E");--gb:rgba(255,255,255,.85);--gs:0 10px 36px rgba(10,14,20,.16),inset 0 1px 0 rgba(255,255,255,.9);--thumb:rgba(43,123,191,.5);--dkbg:rgba(137,207,240,.34);--dktext:#0c2a4a;--dkmut:#3f607f;--dkline:rgba(12,42,74,.16);--bad:#0c2a4a;--good:#2b7bbf;--footbg:#cfe5f7;--o1:#5fb4ec;--o2:#9bd3f5;--o3:#7aa7e8;--sc1:linear-gradient(135deg,rgba(43,123,191,.92),rgba(43,123,191,.72));--t1:#fff;--sc2:linear-gradient(135deg,rgba(137,207,240,.96),rgba(137,207,240,.78));--t2:#0c2a4a;--sc3:linear-gradient(135deg,rgba(12,42,74,.95),rgba(12,42,74,.78));--t3:#fff;--r1:linear-gradient(135deg,rgba(12,42,74,0.95),rgba(12,42,74,0.8));--rt1:#fff;--r2:linear-gradient(135deg,rgba(27,79,134,0.93),rgba(27,79,134,0.76));--rt2:#fff;--r3:linear-gradient(135deg,rgba(38,112,176,0.92),rgba(38,112,176,0.74));--rt3:#fff;--r4:linear-gradient(135deg,rgba(95,180,236,0.92),rgba(95,180,236,0.74));--rt4:#0c2a4a;--r5:linear-gradient(135deg,rgba(191,227,251,0.95),rgba(191,227,251,0.8));--rt5:#0c2a4a}
+body.dark{--bg:#07142b;--ink:#e6eefb;--mut:#93aacb;--blue:#7fb7ff;--mint:#9ccbff;--line:#1a3158;--card:#0d2145;--onblue:#06192f;--glass:linear-gradient(135deg,rgba(120,170,255,.16),rgba(120,170,255,.05));--gb:rgba(255,255,255,.14);--gs:0 10px 36px rgba(2,8,20,.45),inset 0 1px 0 rgba(255,255,255,.1);--thumb:rgba(127,183,255,.5);--dkbg:rgba(8,24,52,.55);--dktext:#e6eefb;--dkmut:#9db8d8;--dkline:rgba(255,255,255,.16);--bad:#9db8d8;--good:#7fb7ff;--footbg:#050f20;--o1:#1e4fd0;--o2:#2563eb;--o3:#1e3a8a;--sc1:linear-gradient(135deg,rgba(46,98,190,.92),rgba(46,98,190,.74));--t1:#fff;--sc2:linear-gradient(135deg,rgba(127,183,255,.9),rgba(127,183,255,.7));--t2:#06192f;--sc3:linear-gradient(135deg,rgba(5,15,32,.96),rgba(5,15,32,.8));--t3:#e6eefb;--r1:linear-gradient(135deg,rgba(10,30,66,0.96),rgba(10,30,66,0.82));--rt1:#e6eefb;--r2:linear-gradient(135deg,rgba(24,58,120,0.93),rgba(24,58,120,0.76));--rt2:#fff;--r3:linear-gradient(135deg,rgba(46,98,190,0.92),rgba(46,98,190,0.74));--rt3:#fff;--r4:linear-gradient(135deg,rgba(100,155,235,0.9),rgba(100,155,235,0.72));--rt4:#06192f;--r5:linear-gradient(135deg,rgba(170,205,250,0.92),rgba(170,205,250,0.76));--rt5:#06192f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+/* Lenis smooth scroll (recommended CSS) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 'DM Sans',sans-serif;transition:background .4s,color .4s;overflow-x:hidden}
+h1,h2,h3{font-family:'Sora',sans-serif;margin:0;line-height:1.05;letter-spacing:-.03em}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:130px 0;position:relative}
+h2{font-size:clamp(2.2rem,5.5vw,4.4rem);font-weight:700;margin-bottom:22px}
+.lead{max-width:56ch;color:var(--mut);margin:0 0 56px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:linear-gradient(90deg,var(--blue),var(--mint));transform:scaleX(0);transform-origin:0 50%;z-index:200}
+
+/* pill nav */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:6px;width:max-content;white-space:nowrap;padding:6px;border-radius:99px;background:rgba(255,255,255,.65);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);border:1px solid rgba(255,255,255,.8);box-shadow:0 8px 30px rgba(10,14,20,.12)}
+body.dark nav{background:rgba(7,20,43,.6);border-color:rgba(255,255,255,.12)}
+nav b{font:700 15px 'Sora',sans-serif;padding:0 14px}
+nav a{text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;transition:background .25s,color .25s}
+nav a:hover,nav a.on{background:var(--ink);color:var(--bg)}
+#mode{border:1px solid rgba(10,14,20,.18);background:transparent;color:var(--ink);width:36px;height:36px;display:grid;place-items:center;border-radius:99px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+body.dark #mode{border-color:rgba(255,255,255,.22)}
+#mode:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#mode svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#mode .moon{display:none}
+body.dark #mode .sun{display:none}
+body.dark #mode .moon{display:block}
+#fs{border:1px solid rgba(10,14,20,.18);background:transparent;color:var(--ink);width:36px;height:36px;margin-left:4px;display:grid;place-items:center;border-radius:99px;cursor:pointer;transition:background .25s,color .25s}
+body.dark #fs{border-color:rgba(255,255,255,.22)}
+#fs:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#fs[hidden]{display:none}
+#fs svg,#totop svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html.fs nav,html.fs .logo{display:none}
+html.fs .hero{min-height:100vh;min-height:100dvh;padding:0}
+#totop{position:fixed;right:24px;bottom:24px;z-index:120;width:48px;height:48px;display:grid;place-items:center;border-radius:10px;background:var(--blue);color:var(--onblue);box-shadow:0 8px 24px rgba(10,14,20,.2);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s var(--ease)}
+#totop.show{opacity:1;transform:none;pointer-events:auto}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.tag{font:700 11px 'Sora',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 20px}
+.hero h1{font-size:clamp(2.8rem,8vw,6.4rem);font-weight:600;letter-spacing:-.035em;max-width:12ch;line-height:1}
+.hero p.sub{max-width:44ch;font-size:1.25rem;color:var(--mut);margin:30px 0 38px}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em}
+.w>i{display:inline-block;font-style:normal}
+.js .w>i{transform:translateY(112%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*.06s + .25s)}
+.js body.ready .w>i{transform:none}
+.btn{display:inline-block;background:var(--blue);color:var(--onblue);font-weight:600;padding:15px 30px;border-radius:10px;text-decoration:none;box-shadow:0 8px 22px rgba(10,14,20,.18);transition:transform .25s var(--ease),box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(10,14,20,.24)}
+
+/* reveals */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .clip{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s cubic-bezier(.77,0,.18,1)}
+.js .clip.in{clip-path:inset(0)}
+
+/* team */
+.photos{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;margin-bottom:60px}
+.ph{aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--line);position:relative;border:1px solid var(--gb);box-shadow:var(--gs)}
+.photos figure:nth-child(2) .ph{aspect-ratio:3/4}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.empty::before{content:"Add photo: " attr(data-file);position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-weight:600;padding:20px;text-align:center}
+figure{margin:0}figcaption{font-size:15px;color:var(--mut);margin-top:10px}
+.mem{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 28px;margin-bottom:12px;border-radius:14px;border:1px solid var(--gb);border-left:5px solid var(--blue);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+.mem h3{font-size:clamp(1.3rem,2.6vw,1.8rem)}.mem span{color:var(--mut)}
+
+/* profile: words light up on scroll */
+.statement{font:600 clamp(1.8rem,4.2vw,3.4rem)/1.2 'Sora',sans-serif;letter-spacing:-.025em;max-width:22ch;margin:0 0 70px}
+.sw{opacity:.16;transition:opacity .25s}.sw.on{opacity:1}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:60px}
+.cols p{margin:0 0 16px}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.facts b{font-family:'Sora',sans-serif}
+
+
+/* learnings: sticky stacking cards */
+.sc{position:sticky;top:calc(90px + var(--n)*18px);border-radius:20px;padding:40px;margin-bottom:26px;min-height:240px;box-shadow:0 -10px 40px rgba(10,14,20,.14)}
+.sc h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:12px}
+.sc p{margin:0;max-width:56ch;opacity:.9}
+.sc{border:1px solid var(--gb);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);box-shadow:var(--gs)}
+.sc:nth-child(1){background:var(--grit),var(--r1);color:var(--rt1)}
+.sc:nth-child(2){background:var(--grit),var(--r2);color:var(--rt2)}
+.sc:nth-child(3){background:var(--grit),var(--r3);color:var(--rt3)}
+.sc:nth-child(4){background:var(--grit),var(--r4);color:var(--rt4)}
+.sc:nth-child(5){background:var(--grit),var(--r5);color:var(--rt5)}
+
+
+/* ten-day learning journey timeline */
+.timeline{position:relative;margin-top:54px}
+.timeline-list{position:relative;display:flex;flex-direction:column;gap:22px;list-style:none;margin:0;padding:0}
+.timeline-list::before{content:"";position:absolute;top:16px;bottom:16px;left:50%;width:2px;border-radius:99px;background:linear-gradient(180deg,var(--mint),var(--blue),var(--line));transform:translateX(-50%) scaleY(0);transform-origin:top;transition:transform 1.5s var(--ease)}
+.timeline.in .timeline-list::before{transform:translateX(-50%) scaleY(1)}
+.tl-item{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);align-items:start;position:relative}
+.tl-marker{grid-column:2;grid-row:1;justify-self:center;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--gb);background:var(--blue);color:var(--onblue);font:700 13px 'Sora',sans-serif;letter-spacing:.02em;box-shadow:0 0 0 7px var(--bg),0 8px 24px rgba(10,14,20,.16);z-index:1;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.tl-card{grid-column:1;grid-row:1;padding:24px 28px;border-radius:18px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease)}
+.tl-item:nth-child(even) .tl-card{grid-column:3}
+.tl-item:nth-child(odd) .tl-card{text-align:right}
+.tl-item:nth-child(even) .tl-card{text-align:left}
+.tl-day{display:inline-block;margin-bottom:9px;color:var(--blue);font:600 12px 'Sora',sans-serif}
+.tl-card h3{font-size:clamp(1.2rem,2vw,1.55rem);margin-bottom:9px}
+.tl-card p{margin:0;color:var(--mut);font-size:16px;line-height:1.6}
+.tl-item:hover .tl-card{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 16px 40px rgba(10,14,20,.14)}
+.tl-item:hover .tl-marker{transform:scale(1.1);box-shadow:0 0 0 7px var(--bg),0 10px 28px rgba(10,14,20,.24)}
+@media(max-width:700px){
+  .timeline{margin-top:36px}
+  .timeline-list{gap:16px}
+  .timeline-list::before{left:23px}
+  .tl-item{grid-template-columns:48px minmax(0,1fr);gap:14px}
+  .tl-marker{grid-column:1;width:40px;height:40px;box-shadow:0 0 0 6px var(--bg),0 8px 24px rgba(10,14,20,.16)}
+  .tl-card,.tl-item:nth-child(even) .tl-card{grid-column:2;text-align:left;padding:21px}
+}
+
+
+/* shared challenge snapshot */
+.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+.challenge-card{padding:30px;border-radius:18px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease)}
+.challenge-card:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:0 16px 40px rgba(10,14,20,.14)}
+.challenge-kicker{display:block;margin-bottom:18px;color:var(--blue);font:700 11px 'Sora',sans-serif;letter-spacing:.13em}
+.challenge-card h3{font-size:clamp(1.25rem,2vw,1.65rem);margin-bottom:12px}
+.challenge-card p{margin:0;color:var(--dkmut);font-size:16px}
+.gallery figure{min-width:0}
+.gallery figcaption{padding:0 4px}
+
+.moments-note{display:flex;align-items:center;gap:22px;max-width:760px;padding:30px 34px;border-radius:20px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+.moments-note-mark{flex:0 0 54px;width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:var(--blue);color:var(--onblue);font-size:25px}
+.moments-note h3{font-size:clamp(1.2rem,2.3vw,1.6rem);margin-bottom:8px}
+.moments-note p{margin:0;color:var(--mut);max-width:55ch}
+
+
+/* Challenge media: featured videos first, then supporting clips and a clean photo grid */
+.challenge-media{margin-top:64px;padding-top:54px;border-top:1px solid var(--dkline)}
+.challenge-media h3{font:700 clamp(1.55rem,3vw,2.2rem)/1.15 'Sora',sans-serif;margin:0 0 12px}
+.challenge-media .media-intro{color:var(--dkmut);max-width:58ch;margin:0 0 28px}
+.video-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0 34px}
+.video-card{overflow:hidden;border-radius:20px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.video-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(10,14,20,.18)}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#06192f}
+.video-card.featured video{aspect-ratio:16/10}
+.video-card-info{padding:17px 20px 20px}
+.video-card-info small{display:inline-block;color:var(--blue);font:600 12px 'Sora',sans-serif;margin-bottom:8px}
+.video-card-info h4{font:600 clamp(1rem,1.8vw,1.25rem)/1.3 'Sora',sans-serif;margin:0;color:var(--dktext)}
+.video-support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 48px}
+.video-support-grid .video-card video{aspect-ratio:16/10}
+.challenge-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.challenge-photo-grid button{display:block;padding:0;border:1px solid var(--gb);border-radius:16px;overflow:hidden;background:var(--glass);cursor:zoom-in;box-shadow:var(--gs);transition:transform .4s var(--ease)}
+.challenge-photo-grid button:hover{transform:translateY(-4px) scale(.99)}
+.challenge-photo-grid img{display:block;width:100%;height:260px;object-fit:cover}
+@media(max-width:820px){.video-feature-grid{grid-template-columns:1fr}.video-support-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.challenge-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.video-support-grid{grid-template-columns:1fr}.challenge-photo-grid{grid-template-columns:1fr}.challenge-photo-grid img{height:auto;aspect-ratio:4/3}}
+
+/* informal team gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.gallery button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;color:inherit}
+.gallery .ph{aspect-ratio:16/11;transition:transform .5s var(--ease)}
+.gallery button:hover .ph{transform:scale(.97)}
+.video{margin-top:22px;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--line)}
+.video iframe{width:100%;height:100%;border:0}
+#lb{position:fixed;inset:0;background:rgba(5,15,32,.9);display:none;place-items:center;z-index:450;padding:24px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+#lb.open{display:grid}#lb img{max-height:86vh;border-radius:14px}
+#lb button{position:absolute;top:20px;right:24px;border:0;background:var(--mint);border-radius:99px;padding:10px 20px;font-weight:700;cursor:pointer}
+
+
+footer{background:var(--footbg);color:var(--dktext);padding:120px 0 50px;text-align:center}
+footer h2{font-size:clamp(2.6rem,9vw,7rem);margin-bottom:34px}
+footer small{display:block;margin-top:70px;color:var(--dkmut)}
+
+.pick{position:relative;max-width:620px;margin:0 auto;padding:10px 0;border-radius:24px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+#wheel{position:relative;height:300px;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth;padding:110px 0;scrollbar-width:none;outline:none;-webkit-mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent);mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent)}
+#wheel::-webkit-scrollbar{display:none}
+.pi{height:80px;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer}
+.pi h3{font-size:clamp(1.6rem,3.8vw,2.5rem);transition:color .25s}
+.pi span{font-size:15px;color:var(--mut)}
+.pi.sel h3{color:var(--blue)}
+.hint{text-align:center;color:var(--mut);font-size:15px;margin:16px 0 0}
+
+/* tinted glass layer */
+.orbs{--hl:.8;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs::before{content:"";position:absolute;inset:0;opacity:.4;background:radial-gradient(42vw 42vw at 8% 18%,var(--o1),transparent 70%),radial-gradient(38vw 38vw at 92% 55%,var(--o2),transparent 70%),radial-gradient(34vw 34vw at 45% 100%,var(--o3),transparent 70%)}
+.orbs i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;translate:0 var(--oy,0px);animation:drift var(--d,26s) ease-in-out infinite;animation-delay:calc(var(--d,26s) * -.5);will-change:transform;
+  background:radial-gradient(circle at 30% 24%,rgba(255,255,255,var(--hl)),rgba(255,255,255,0) 34%),radial-gradient(circle at 60% 65%,var(--ca),var(--cb) 72%);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:inset -10px -14px 30px rgba(255,255,255,.16),inset 8px 10px 24px rgba(255,255,255,.3),0 18px 50px var(--cs);
+  -webkit-backdrop-filter:blur(6px) saturate(150%);backdrop-filter:blur(6px) saturate(150%)}
+.orbs .a{--ca:rgba(155,211,245,.8);--cb:rgba(95,180,236,.3);--cs:rgba(95,180,236,.25)}
+.orbs .b{--ca:rgba(43,123,191,.6);--cb:rgba(43,123,191,.2);--cs:rgba(43,123,191,.22)}
+.orbs .c{--ca:rgba(12,42,74,.5);--cb:rgba(12,42,74,.14);--cs:rgba(12,42,74,.2)}
+body.dark .orbs{--hl:.28}
+body.dark .orbs::before{opacity:.3}
+body.dark .orbs i{border-color:rgba(255,255,255,.2)}
+body.dark .orbs .a{--ca:rgba(127,183,255,.55);--cb:rgba(127,183,255,.16);--cs:rgba(127,183,255,.2)}
+body.dark .orbs .b{--ca:rgba(46,98,190,.7);--cb:rgba(46,98,190,.25);--cs:rgba(46,98,190,.3)}
+body.dark .orbs .c{--ca:rgba(30,58,138,.75);--cb:rgba(30,58,138,.3);--cs:rgba(30,58,138,.35)}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(46px,-34px) scale(1.04)}66%{transform:translate(-34px,28px) scale(.97)}}
+
+nav,body.dark nav{background-image:var(--grit)}
+/* logo */
+.logo{position:fixed;top:14px;left:16px;z-index:110;display:flex;align-items:center;height:50px;padding:6px 14px;border-radius:14px;background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(10,14,20,.16);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);text-decoration:none}
+.logo img{height:36px;width:auto}
+.logo span{display:none;font:700 15px 'Sora',sans-serif;color:#0c2a4a;letter-spacing:.02em}
+.facts{padding:6px 28px;border-radius:16px;border:1px solid var(--gb);background:var(--grit),var(--glass);box-shadow:var(--gs);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+.facts li:last-child{border-bottom:0}
+#bar{height:5px}
+html{scrollbar-width:thin;scrollbar-color:var(--thumb) transparent}
+::-webkit-scrollbar{width:16px}
+::-webkit-scrollbar-track{background:rgba(255,255,255,.12)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,rgba(255,255,255,.6),var(--thumb));border:4px solid transparent;background-clip:padding-box;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,rgba(255,255,255,.75),var(--blue));background-clip:padding-box}
+
+@media(max-width:1000px){nav{left:auto;right:16px;transform:none}}
+@media(max-width:560px){nav{top:12px;right:12px;gap:4px}nav b{padding:0 6px;font-size:13px}.logo{top:12px;left:12px;height:42px;padding:4px 10px}.logo img{height:28px}}
+@media(max-width:820px){
+  .moments-note{padding:24px}
+  section{padding:90px 0}
+  nav a{display:none}
+    .cols,.challenge-grid{grid-template-columns:1fr}
+  .sc{padding:30px}
+  .mem{flex-direction:column;gap:2px}
+}
+@media(max-width:560px){.moments-note{align-items:flex-start;gap:14px}.moments-note-mark{flex-basis:44px;width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+  #curtain{display:none}
+}
+
+/* Editorial introduction: content over résumé-style fact lists */
+.experience-intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:clamp(32px,7vw,90px);align-items:end}
+.experience-kicker{font:700 11px 'Sora',sans-serif;letter-spacing:.16em;color:var(--blue);margin:0 0 18px}
+.experience-intro h2{margin:0;max-width:11ch}
+.experience-copy{max-width:52ch;margin:0 0 8px;color:var(--mut);font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.75}
+@media(max-width:820px){.experience-intro{grid-template-columns:1fr;gap:22px}.experience-intro h2{max-width:16ch}}
+
+/* Timeline cards pair each day's note with one documentary image. */
+.tl-media{margin-top:18px;display:grid;gap:12px}
+.tl-photo{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:13px;border:1px solid var(--gb);box-shadow:0 8px 24px rgba(10,14,20,.12)}
+.tl-video-wrap{overflow:hidden;border-radius:13px;border:1px solid var(--gb);background:var(--card)}
+.tl-video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#06192f}
+.tl-video-label{display:block;padding:9px 12px;color:var(--mut);font-size:12px;font-weight:600}
+.tl-blank{aspect-ratio:16/10;display:grid;place-items:center;padding:20px;border:1.5px dashed var(--line);border-radius:13px;background:rgba(43,123,191,.04);color:var(--mut);font-size:15px;font-weight:600;text-align:center}
+body.dark .tl-blank{background:rgba(127,183,255,.06)}
+@media(max-width:700px){.tl-photo{aspect-ratio:16/9}}
+
+.challenge-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:820px){.challenge-grid-two{grid-template-columns:1fr}}
+
+/* Informal photo dump */
+.team-dump-gallery{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:14px}
+.team-dump-gallery button{overflow:hidden;border-radius:16px;border:1px solid var(--gb);background:var(--glass);box-shadow:var(--gs);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.team-dump-gallery button:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(10,14,20,.16)}
+.team-dump-gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.team-dump-gallery button:hover img{transform:scale(1.04)}
+.team-dump-gallery button:nth-child(5n+1){grid-row:span 2}
+.team-dump-gallery button:nth-child(7n+3){grid-column:span 2}
+@media(max-width:820px){.team-dump-gallery{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:160px}}
+@media(max-width:560px){.team-dump-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:145px;gap:10px}.team-dump-gallery button:nth-child(7n+3){grid-column:span 1}}
+
+
+/* Individual reflections: readable long-form cards */
+.reflections-stack{display:flex;flex-direction:column;gap:22px}
+.reflections-stack .sc{position:relative;top:auto;min-height:0;margin:0;padding:34px 40px}
+.reflection-card h3{margin-bottom:18px}
+.reflection-copy{max-width:78ch}
+.reflection-copy p{max-width:none;line-height:1.78;margin:0;opacity:.94}
+.reflection-copy p+p{margin-top:16px}
+.reflection-copy .reflection-last{margin-top:22px;font-weight:600}
+.reflection-pending{min-height:130px!important;display:flex;flex-direction:column;justify-content:center}
+.reflection-pending .pending-note{margin:0;opacity:.75;font-style:italic}
+@media(max-width:820px){.reflections-stack .sc{padding:28px}}
+
+/* ---------- full screen presentation mode ----------
+   Going full screen turns the hero into a stage: the page chrome fades
+   away and the team name decodes letter by letter. Esc brings it back. */
+:root{--mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+html.fs .hero{padding:0;justify-content:center}
+html.fs .hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+html.fs .hero h1{position:relative;max-width:none;margin:0;font-family:var(--mono);font-weight:600;letter-spacing:.02em;font-size:clamp(2.4rem,8.5vw,7.6rem);line-height:1.1}
+html.fs .hero .tag{margin-bottom:20px}
+html.fs .hero p.sub{max-width:52ch;margin:24px auto 0}
+html.fs .hero .btn{display:none}
+html.fs #totop{display:none}
+.hero h1 .ch{display:inline-block}
+html.fs .hero h1 .ch{width:1ch;text-align:center}
+.hero h1 .ch.pending{color:var(--blue)}
+.hero h1 .ch.on{color:var(--ink)}
+html.fs .hero h1.settled::after{content:"";position:absolute;inset:-34% -8%;z-index:-1;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,rgba(43,123,191,.3),transparent 72%);opacity:0;animation:settleGlow 1.6s var(--ease) forwards}
+/* no scrollbar in full screen: the stage is the whole view */
+html.fs{scrollbar-width:none}
+html.fs::-webkit-scrollbar,html.fs body::-webkit-scrollbar{width:0;height:0;display:none}
+/* ---------- full screen deck ----------
+   In full screen the page stops being a page: each section takes the whole
+   screen and scrolling moves from one to the next, instead of drifting through
+   the gaps in between. The timeline and the reflections are read, not flipped
+   through, so they scroll raw. */
+html.fs .wrap{width:100%}
+/* the timeline spine: in full screen it crosses the whole screen, so it is
+   thinned down to a guide instead of a wall */
+html.fs .timeline-list::before{width:1px;opacity:.4}
+/* in full screen things fade in, but they do not slide: a moving box would
+   shift the unit under the deck and break the landing */
+html.fs .rv{transform:none!important}
+html.fs .deck-head,
+html.fs #team,
+html.fs #experience{min-height:100dvh;display:flex;flex-direction:column;justify-content:safe center}
+html.fs #challenge .challenge-grid,
+html.fs #challenge .video-feature-grid,
+html.fs #challenge .video-support-grid,
+html.fs #challenge .challenge-photo-grid{min-height:100dvh;align-content:center}
+
+@keyframes settleGlow{0%{opacity:0}35%{opacity:.95}100%{opacity:0}}
+
+/* ---------- media placeholders ----------
+   The photos and videos land later, so empty slots keep their shape
+   instead of collapsing into broken image icons. */
+.media-missing{display:grid;place-content:center;gap:6px;width:100%;padding:16px;border-radius:12px;border:1.5px dashed var(--line);background:rgba(43,123,191,.05);color:var(--mut);text-align:center;font-size:14px;font-weight:500}
+.media-missing code{font:600 11px var(--mono);color:var(--blue);word-break:break-all}
+body.dark .media-missing{background:rgba(127,183,255,.07)}
+.media-missing--over{position:absolute;inset:0;border-radius:inherit;background:rgba(5,15,32,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.video-card,.tl-video-wrap{position:relative}
+@media(prefers-reduced-motion:reduce){html.fs .hero h1.settled::after{display:none}}
+
+</style>
+</head>
+<body>
+
+<div id="bar" aria-hidden="true"></div>
+<div class="orbs" aria-hidden="true">
+  <i class="a" style="--s:300px;--x:4%;--y:10%;--d:28s"></i>
+  <i class="b" style="--s:180px;--x:82%;--y:8%;--d:22s"></i>
+  <i class="c" style="--s:240px;--x:70%;--y:52%;--d:32s"></i>
+  <i class="a" style="--s:140px;--x:14%;--y:62%;--d:20s"></i>
+  <i class="b" style="--s:320px;--x:40%;--y:74%;--d:36s"></i>
+  <i class="c" style="--s:110px;--x:56%;--y:26%;--d:24s"></i>
+  <i class="a" style="--s:200px;--x:90%;--y:80%;--d:30s"></i>
+</div>
+<a class="logo" href="#top" aria-label="Singapore University of Technology and Design"><span style="display:block">SUTD</span></a>
+
+<nav aria-label="Main">
+  <b>Not Imposter</b>
+  <a href="#team">Team</a><a href="#experience">Experience</a><a href="#timeline">Timeline</a><a href="#learnings">Reflections</a><a href="#challenge">Challenge</a><a href="#moments">Photo dump</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="tag rv">ISTD CSD · Team 4</p>
+    <h1 data-split>Not Imposter</h1>
+    <p class="sub rv" style="--d:.4s">Ten days exploring Python, AI, robotics, and more.</p>
+    <a class="btn" href="#timeline">Explore our journey</a>
+  </div>
+</header>
+
+<section id="team">
+  <div class="wrap">
+    <h2 class="rv">Our team</h2>
+    <p class="lead rv">The five of us, from the first session to the final challenge.</p>
+    <div class="pick rv">
+      <div id="wheel" data-lenis-prevent tabindex="0" aria-label="Team members. Scroll to browse.">
+        <div class="pi"><h3>Xinpei</h3></div>
+        <div class="pi"><h3>Yuan Yi</h3></div>
+        <div class="pi"><h3>Adith</h3></div>
+        <div class="pi"><h3>Geethika</h3></div>
+        <div class="pi"><h3>Hosea</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="experience-intro">
+      <div>
+        <p class="experience-kicker rv">THE EXPERIENCE</p>
+        <h2 class="rv">A first look at computer science.</h2>
+      </div>
+      <p class="experience-copy rv">Across ten days, we moved between Python, AI, Raspberry Pi, competitive programming, and robotics. Some sessions introduced new ideas; others let us build, test, and see them work.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="timeline">
+  <div class="wrap">
+    <h2 class="rv">Journey highlights</h2>
+    <p class="lead rv">From the first Python session to the Thymio challenge, these are the days we documented along the way.</p>
+    <div class="timeline rv">
+      <ol class="timeline-list" aria-label="Highlights from the learning journey">
+      <li class="tl-item rv" style="--d:0.00s">
+        <span class="tl-marker" aria-hidden="true">01</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 01</span>
+          <h3>Python and an introduction to AI</h3>
+          <p>We started with Python, then explored what AI is and saw a few examples in a short showcase.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-01-python-ai.jpg" alt="Python and AI workshop" loading="lazy"></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.06s">
+        <span class="tl-marker" aria-hidden="true">02</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 02</span>
+          <h3>Programming a robot through a maze</h3>
+          <p>Using Codex, we built a program simulation for a bot that had to avoid obstacles and reach its destination.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-02-codex-maze.jpg" alt="Laptop during the Codex and maze simulation session" loading="lazy"></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.12s">
+        <span class="tl-marker" aria-hidden="true">03</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 03</span>
+          <h3>Campus orientation and our first website</h3>
+          <p>We explored the SUTD campus, then built and published a website of our own. That experience helped us put this site together.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-03-campus-orientation.jpg" alt="Campus orientation and makerspace" loading="lazy"></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.18s">
+        <span class="tl-marker" aria-hidden="true">04</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 04</span>
+          <h3>Coding with Raspberry Pi</h3>
+          <p>A hands-on session focused on writing and running code with a Raspberry Pi.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-04-raspberry-pi.jpg" alt="Raspberry Pi coding setup" loading="lazy"></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.24s">
+        <span class="tl-marker" aria-hidden="true">05</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 05</span>
+          <h3>AI, a robot arm, and competitive programming</h3>
+          <p>We trained an AI model to help a JetArm robot pick up a mouse, and had our first introduction to competitive programming.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-05-jetarm-ai.jpg" alt="JetArm robot arm activity" loading="lazy"></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.30s">
+        <span class="tl-marker" aria-hidden="true">06</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 06</span>
+          <h3>Getting started with Thymio</h3>
+          <p>We spent the session getting familiar with the Thymio robot and trying out what it could do.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-06-thymio-workshop.jpg" alt="Thymio robot workshop" loading="lazy"><div class="tl-video-wrap"><video class="tl-video" controls playsinline preload="metadata" poster="media/posters/day-06-thymio-demo.jpg"><source src="media/videos/day-06-thymio-demo.mp4" type="video/mp4">Your browser does not support HTML video.</video><span class="tl-video-label">Thymio in action</span></div></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.36s">
+        <span class="tl-marker" aria-hidden="true">07</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 07</span>
+          <h3>A competitive programming challenge</h3>
+          <p>An exam-style challenge put our problem-solving skills to work.</p>
+          <div class="tl-media"><div class="tl-blank"><span>No photos from this session</span></div></div>
+        </article>
+      </li>
+      <li class="tl-item rv" style="--d:0.42s">
+        <span class="tl-marker" aria-hidden="true">08</span>
+        <article class="tl-card">
+          <span class="tl-day">Day 08</span>
+          <h3>The Thymio challenge</h3>
+          <p>First, we programmed the Thymio to write “SUTD” and four random letters. Then we set it a maze task: detect the walls and follow them through.</p>
+          <div class="tl-media"><img class="tl-photo" src="media/photos/day-08-thymio-challenge.jpeg" alt="Thymio navigating the maze challenge" loading="lazy"></div>
+        </article>
+      </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="learnings">
+  <div class="wrap">
+    <h2 class="rv">Individual reflections</h2>
+    <p class="lead rv">What challenged us, what clicked, and what we’ll remember.</p>
+    <div class="stack reflections-stack">
+      <article class="sc reflection-card" style="--n:0">
+        <h3>Xinpei</h3>
+        <div class="reflection-copy">
+          <p>Overall, this programme was really fulfilling, and I feel like I learnt a lot about programming and how AI works in practice. Since I was kind of unfamiliar with Python, parts of the programme were definitely challenging. For both the Thymio and competitive programming, coming up with the logic to solve the problems was actually quite okay, but translating those ideas into proper Python syntax and working code was really hard and I struggled so much with that.</p>
+          <p>One of the more interesting parts of the programme was working with the Thymio robot. It was quite satisfying to see the code translate into physical movement. For the robotic arm, it was pretty cool getting to train an AI to recognise objects instead of just using generative AI tools like usual, and we also learnt some basic ML concepts along the way.</p>
+          <p>Beyond the technical stuff, it was pretty fun meeting new people. I also feel that it’s really cool getting to meet people who are so good at programming working in their element, including the TAs and my fellow students and teammates. Overall, I am really glad that I joined this programme :D</p>
+        </div>
+      </article>
+      <article class="sc reflection-card" style="--n:1">
+        <h3>Yuan Yi</h3>
+        <div class="reflection-copy">
+          <p>One of the biggest hurdles was learning Thymio’s syntax while making sure my Python logic would translate correctly to the robot system. On top of that, building my own website turned out to be harder than expected. I didn’t realise how much was involved in getting a domain, uploading files to GitHub, and getting everything checked. Learning JavaScript for the first time added another layer of difficulty.</p>
+          <p>I leaned heavily on sample code, running tests with my own versions and debugging my logic step by step. Having a positive learning attitude made a big difference. I wasn’t afraid to fail and retry over and over, as long as I understood the reasoning behind my code.</p>
+          <p class="reflection-last">Keep learning, and don’t be afraid to test new ideas. There’s no harm in trying.</p>
+        </div>
+      </article>
+      <article class="sc reflection-card" style="--n:2">
+        <h3>Adith</h3>
+        <div class="reflection-copy">
+          <p>This program has been very valuable and meaningful in shaping my understanding of the different branches of computer science, as my team and I got a taste of everything that is part of the syllabus. One of the major hurdles that I had to deal with was participating in the different activities with limited programming knowledge, as my other teammates had some form of experience through taking H2 Computing or having done programming before. But I had no prior programming knowledge and had to learn from scratch, which I really felt during the Thymio and Raspberry Pi workshops.</p>
+          <p>Fortunately, my groupmates were really kind enough to guide me through every activity and explain things to me in detail so that I could catch up with them. The friends I made along the way and the many things I learnt from the TAs during these past few days have made this course really enjoyable and worthwhile, and I am thankful to be a part of this.</p>
+        </div>
+      </article>
+      <article class="sc reflection-card" style="--n:3">
+        <h3>Geethika</h3>
+        <div class="reflection-copy">
+          <p>Taking part in the ISTD Computing &amp; Design Learning Programme at SUTD was an interesting and meaningful experience. Throughout the programme, I got to explore different areas of computing, such as Python programming, artificial intelligence, website development and robotics. These activities allowed me to learn more about technology beyond what I usually learn in school.</p>
+          <p>One of the main things I learnt was how programming can be used to solve real-life problems. During the Python and competitive programming workshops, I improved my logical thinking and learnt how to approach problems step by step. I also realised that coding is not just about writing a programme that works. It also involves testing it, finding mistakes and making changes to improve it. This was especially clear during the AI workshop, where we used AI tools to help build and test a virtual delivery robot. I learnt that although AI can make coding easier, we still need to check its work and make sure everything functions properly.</p>
+          <p>I also enjoyed the robotics workshops because I could see how the code I wrote affected the movements of the robots. It was interesting to learn how software, sensors and hardware work together. Having the chance to experiment with actual robots made learning more engaging and helped me better understand the concepts.</p>
+          <p>Besides gaining technical skills, I also learnt the importance of teamwork. Working with others allowed me to hear different ideas and learn from their approaches. I realised that good teamwork involves communicating clearly, sharing responsibilities and helping one another when facing difficulties.</p>
+          <p>Overall, this programme gave me a better understanding of computing and its applications. It also taught me to be more patient when solving problems and not give up when things do not work on the first try. I hope to use what I have learnt in future projects and continue exploring different areas of technology.</p>
+        </div>
+      </article>
+      <article class="sc reflection-card" style="--n:4">
+        <h3>Hosea</h3>
+        <div class="reflection-copy">
+          <p>Overall, I have experienced a lot from the ISTD computing and design learning programme at SUTD, getting to explore a range of topics from controlling a robotic gripper to pick up objects, practicing my competitive programming skills, learning more about using open source frameworks as well as a key focus on local AI usage to move robots. Through this, I had the chance to sharpen my skills and push myself, helping me gain first hand experience into many different domains.</p>
+          <p>Of course, beyond the programming part, to me, the people I interacted with were the star of the show, including the TAs, most of which I chatted with and clarified my doubts with, as well as the people I worked together with. Hopefully in the future, I would able to use the skills learnt and applied here to my future projects, be it the hard or soft skills.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="challenge" class="dk">
+  <div class="wrap">
+    <div class="deck-head">
+      <h2 class="rv">The Thymio challenge</h2>
+      <p class="lead rv">The challenge had two tasks: program the Thymio to draw letters, then guide it through a maze by following the walls.</p>
+    </div>
+    <div class="challenge-grid challenge-grid-two">
+      <article class="challenge-card rv">
+        <span class="challenge-kicker">TASK 01</span>
+        <h3>Drawing with Thymio</h3>
+        <p>We programmed the robot to write “SUTD” and four randomly assigned letters.</p>
+      </article>
+      <article class="challenge-card rv" style="--d:.1s">
+        <span class="challenge-kicker">TASK 02</span>
+        <h3>Following the maze walls</h3>
+        <p>The second task was to detect the walls and follow them through the maze.</p>
+      </article>
+    </div>
+    <div class="challenge-media">
+      <h3 class="rv">Watch the challenge</h3>
+      <p class="media-intro rv">The two 8× videos show the main tasks. The shorter clips capture other attempts from the session.</p>
+      <div class="video-feature-grid">
+        <article class="video-card featured rv"><video controls playsinline preload="metadata" poster="media/posters/robot-drawing-8x.jpg"><source src="media/videos/robot-drawing-8x.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="video-card-info"><small>Featured · 8× speed</small><h4>Robot drawing with the bot</h4></div></article>
+        <article class="video-card featured rv" style="--d:.1s"><video controls playsinline preload="metadata" poster="media/posters/robot-maze-8x.jpg"><source src="media/videos/robot-maze-8x.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="video-card-info"><small>Featured · 8× speed</small><h4>The bot navigating the maze</h4></div></article>
+      </div>
+      <div class="video-support-grid">
+        <article class="video-card rv"><video controls playsinline preload="metadata" poster="media/posters/robot-maze-closeup.jpg"><source src="media/videos/robot-maze-closeup.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="video-card-info"><h4>Maze navigation close-up</h4></div></article>
+        <article class="video-card rv" style="--d:.08s"><video controls playsinline preload="metadata" poster="media/posters/maze-run.jpg"><source src="media/videos/maze-run.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="video-card-info"><h4>Another maze run</h4></div></article>
+        <article class="video-card rv" style="--d:.16s"><video controls playsinline preload="metadata" poster="media/posters/sutd-drawing.jpg"><source src="media/videos/sutd-drawing.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="video-card-info"><h4>Drawing the SUTD outline</h4></div></article>
+      </div>
+      <h3 class="rv">Challenge photos</h3><p class="media-intro rv">A few views of the maze, the robot, and the work in progress.</p>
+      <div class="challenge-photo-grid gallery">
+        
+        <button type="button" class="rv" style="--d:.05s"><img src="media/photos/maze-detail-02.jpeg" alt="Cardboard maze and robot"></button>
+        <button type="button" class="rv" style="--d:.1s"><img src="media/photos/team-at-challenge.jpg" alt="Team working around the robot maze"></button>
+        <button type="button" class="rv" style="--d:.15s"><img src="media/photos/robot-drawing-process.jpg" alt="Robot drawing activity in progress"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="moments">
+  <div class="wrap">
+    <div class="deck-head">
+      <h2 class="rv">Team photo dump</h2>
+      <p class="lead rv">The other bits of the ten days: group photos, coffee runs, meals, campus corners, and everything in between.</p>
+    </div>
+    <div class="team-dump-gallery gallery">
+      <button type="button" class="rv" style="--d:0.00s"><img src="media/photos/team-dump-Day1_2.jpg" alt="Team photo dump image 1" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.05s"><img src="media/photos/team-dump-Day2_2.jpeg" alt="Team photo dump image 2" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.10s"><img src="media/photos/team-dump-Day3_2.JPG" alt="Team photo dump image 3" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.15s"><img src="media/photos/team-dump-Day3_3.JPG" alt="Team photo dump image 4" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.20s"><img src="media/photos/team-dump-Day5_1.jpg" alt="Team photo dump image 5" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.25s"><img src="media/photos/team-dump-Day5_3.jpeg" alt="Team photo dump image 6" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.00s"><img src="media/photos/team-dump-informal-1.jpg" alt="Team photo dump image 7" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.05s"><img src="media/photos/team-dump-informal-2.jpg" alt="Team photo dump image 8" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.10s"><img src="media/photos/team-dump-informal-3.jpg" alt="Team photo dump image 9" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.15s"><img src="media/photos/team-dump-informal-4.jpg" alt="Team photo dump image 10" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.20s"><img src="media/photos/team-dump-informal-5.jpg" alt="Team photo dump image 11" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.25s"><img src="media/photos/team-dump-informal-6.jpg" alt="Team photo dump image 12" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.00s"><img src="media/photos/team-dump-informal-7.jpg" alt="Team photo dump image 13" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.05s"><img src="media/photos/team-dump-campus-pose.jpg" alt="Two teammates outside on campus" loading="lazy"></button>
+      <button type="button" class="rv" style="--d:0.10s"><img src="media/photos/team-dump-campus-view.jpg" alt="Campus buildings and outdoor walkway" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2 class="rv">Thank you</h2>
+    <small>Not Imposter · Team 4 · ISTD CSD · Ten days of discovery</small>
+  </div>
+</footer>
+
+<a id="totop" class="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<div id="lb" data-lenis-prevent role="dialog" aria-label="Enlarged photo"><button type="button" id="lbx">Close</button><img alt=""></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+if(!reduce)document.documentElement.classList.add('js');
+
+// Lenis smooth scroll: eased, inertial scrolling for wheel and trackpad (touch stays native)
+let lenis=null;
+if(window.Lenis&&!reduce){
+  lenis=new Lenis({lerp:.085,smoothWheel:true,wheelMultiplier:1});
+  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};
+  requestAnimationFrame(raf);
+  // Eased jumps for in-page links
+  $('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+    const id=a.getAttribute('href');
+    if(id==='#top'){e.preventDefault();lenis.scrollTo(0,{duration:1.6});return}
+    const t=id.length>1&&document.querySelector(id);
+    if(t){e.preventDefault();lenis.scrollTo(t,{offset:-80,duration:1.5})}
+  }));
+}
+
+// Split headline into masked words, and every word into one cell per letter.
+// The letter cells are what the full screen scramble rewrites.
+$('[data-split]').forEach(el=>{
+  const text=el.textContent.trim();
+  el.setAttribute('aria-label',text);
+  el.innerHTML=text.split(/\s+/).map((w,i)=>
+    `<span class="w" aria-hidden="true"><i style="--i:${i}">${[...w].map(c=>`<span class="ch" data-c="${c}">${c}</span>`).join('')}</i></span>`
+  ).join(' ');
+});
+// Split scrub statement into words
+const scrubs=$('.scrub').map(el=>{
+  el.innerHTML=el.textContent.trim().split(/\s+/).map(w=>`<span class="sw">${w}</span>`).join(' ');
+  return {el,w:$('.sw',el)};
+});
+
+// Intro curtain
+addEventListener('load',()=>setTimeout(()=>document.body.classList.add('ready'),reduce?0:100));
+
+// Reveal on scroll
+const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$('.rv,.clip').forEach(el=>io.observe(el));
+const pendingRv=$('.rv:not(.in)');
+
+const orbEls=$('.orbs i');
+// Scroll: progress bar + scrub words
+const bar=document.getElementById('bar');const toTop=document.getElementById('totop');let tick=false;
+function onScroll(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  toTop.classList.toggle('show',scrollY>innerHeight*.8);
+  bar.style.transform='scaleX('+(max>0?Math.min(scrollY/max,1):0)+')';
+  if(!reduce)orbEls.forEach((o,i)=>o.style.setProperty('--oy',(Math.sin(scrollY/520+i*1.9)*70).toFixed(1)+'px'));
+  scrubs.forEach(s=>{
+    const r=s.el.getBoundingClientRect();
+    const p=Math.max(0,Math.min(1,(innerHeight*.85-r.top)/(r.height+innerHeight*.25)));
+    s.w.forEach((w,i)=>w.classList.toggle('on',reduce||i/s.w.length<p));
+  });
+  // A fast jump can sail past a section without it ever entering the observer:
+  // anything already in view is shown right away.
+  pendingRv.forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight*.92&&r.bottom>0)el.classList.add('in')});
+  tick=false;
+}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+
+// Active nav link
+const links=$('nav a');
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$('section[id]').forEach(s=>so.observe(s));
+
+// Team member wheel picker
+const wheel=document.getElementById('wheel');
+if(wheel){
+  const items=$('.pi',wheel);let wt=false;
+  const spin=()=>{
+    const r=wheel.getBoundingClientRect(),mid=r.top+r.height/2;
+    items.forEach(it=>{
+      const b=it.getBoundingClientRect(),d=(b.top+b.height/2-mid)/b.height,a=Math.min(Math.abs(d),2.5);
+      it.style.transform=`perspective(600px) rotateX(${(-d*16).toFixed(1)}deg) scale(${(1-a*.16).toFixed(3)})`;
+      it.style.opacity=Math.max(.3,1-a*.36).toFixed(2);
+      it.classList.toggle('sel',Math.abs(d)<.5);
+    });
+    wt=false;
+  };
+  wheel.addEventListener('scroll',()=>{if(!wt){wt=true;requestAnimationFrame(spin)}},{passive:true});
+  items.forEach(it=>it.addEventListener('click',()=>wheel.scrollTo({top:it.offsetTop-(wheel.clientHeight-it.offsetHeight)/2,behavior:'smooth'})));
+  addEventListener('resize',spin);spin();
+}
+
+// Theme: M switches between light and dark
+addEventListener('keydown',e=>{
+  if(e.key.toLowerCase()==='m'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||'')){
+    document.body.classList.toggle('dark');
+  }
+});
+
+// Lightbox
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+$('.gallery button').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');if(!im)return;lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('open');if(lenis)lenis.stop()}));
+const closeLb=()=>{lb.classList.remove('open');if(lenis)lenis.start()};
+document.getElementById('lbx').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+
+// Full screen: hides the nav, logo and browser chrome, and turns the hero into a
+// stage where the team name decodes letter by letter. Esc exits, F toggles.
+const fsBtn=document.getElementById('fs');
+const heroTitle=document.querySelector('.hero h1');
+const charCells=heroTitle?[...heroTitle.querySelectorAll('.ch')]:[];
+const GLYPHS='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#%&*+=/<>';
+let fsMode=false,scrambleRAF=null;
+
+function setFsMode(on){
+  if(fsMode===on) return;
+  fsMode=on;
+  document.documentElement.classList.toggle('fs',on);
+  document.body.classList.add('ready');            // make sure the masked reveal is finished
+  if(on){
+    // Lenis copies the wheel multiplier into its own scroll engine, so that is
+    // the one to switch off: the deck drives the movement while full screen.
+    if(lenis){lenis.options.wheelMultiplier=0;lenis.virtualScroll.options.wheelMultiplier=0;lenis.scrollTo(0,{immediate:true});}else scrollTo(0,0);
+    scrambleName();
+  }else{
+    if(lenis){lenis.options.wheelMultiplier=1;lenis.virtualScroll.options.wheelMultiplier=1;lenis.resize();}
+    deckBusy=false;deckAccum=0;deckPending=0;
+    resetName();
+  }
+}
+
+// Scramble Text (after DesignBookmark): every letter flickers through random
+// glyphs and settles on the right one, left to right with a little randomness.
+function scrambleName(){
+  if(!charCells.length) return;
+  if(scrambleRAF){cancelAnimationFrame(scrambleRAF);scrambleRAF=null;}
+  charCells.forEach(c=>{c.textContent=c.dataset.c;c.classList.remove('on');c.classList.add('pending')});
+  if(reduce){charCells.forEach(c=>{c.classList.remove('pending');c.classList.add('on')});return;}
+  const t0=performance.now(),FLICK=55;
+  charCells.forEach((c,i)=>{c._at=t0+260+i*45+Math.random()*320;c._next=t0});
+  const frame=now=>{
+    let left=0;
+    charCells.forEach(c=>{
+      if(c.classList.contains('on')) return;
+      if(now>=c._at){c.textContent=c.dataset.c;c.classList.remove('pending');c.classList.add('on');return;}
+      left++;
+      if(now>=c._next){c.textContent=GLYPHS[(Math.random()*GLYPHS.length)|0];c._next=now+FLICK;}
+    });
+    if(left) scrambleRAF=requestAnimationFrame(frame);
+    else{scrambleRAF=null;if(heroTitle) heroTitle.classList.add('settled');}
+  };
+  scrambleRAF=requestAnimationFrame(frame);
+}
+function resetName(){
+  if(scrambleRAF){cancelAnimationFrame(scrambleRAF);scrambleRAF=null;}
+  charCells.forEach(c=>{c.textContent=c.dataset.c;c.classList.remove('pending');c.classList.add('on')});
+  if(heroTitle) heroTitle.classList.remove('settled');
+}
+
+const apiFullscreen=()=>!!document.fullscreenElement;
+// F11 hides the browser chrome without an API event, so guess from the viewport too.
+const looksFullscreen=()=>{const sh=screen.height||0,sw=screen.width||0;return !!sh&&!!sw&&innerHeight>=sh-45&&innerWidth>=sw-45};
+const toggleFullscreen=()=>{
+  if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  else if(document.fullscreenEnabled) document.documentElement.requestFullscreen().catch(()=>{});
+};
+if(fsBtn) fsBtn.addEventListener('click',toggleFullscreen);
+document.addEventListener('fullscreenchange',()=>setFsMode(apiFullscreen()));
+// ---------- full screen deck ----------
+// The page advances one thing at a time: a section, a day of the timeline, a
+// reflection. Lenis animates the move, so you never land in the middle of a
+// page and never see half of the next one.
+const DECK_SEL='header.hero, #team, #experience, #timeline, #learnings, .deck-head, #challenge .challenge-grid, #challenge .video-feature-grid, #challenge .video-support-grid, #challenge .challenge-photo-grid';
+const deckEase=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+// Browsers report the wheel in pixels, lines or pages depending on the device:
+// a line-mode mouse gives deltaY 3, which is 30 times weaker than a pixel notch.
+const wheelDelta=e=>{
+  if(e.deltaMode===1) return e.deltaY*16.667;
+  if(e.deltaMode===2) return e.deltaY*innerHeight;
+  return e.deltaY;
+};
+// A scroll to a place, with or without Lenis.
+const scrollToPos=(y,duration)=>{
+  if(lenis) lenis.scrollTo(y,{duration:duration||0,easing:deckEase,force:true});
+  else window.scrollTo({top:y,behavior:duration?'smooth':'auto'});
+};
+let deckBusy=false, deckAccum=0, deckCool=0, freeAccum=0;
+// Layout position, not painted position: the reveal animation offsets the box
+// by its transform, which would land the deck short of every unit.
+const deckLayoutTop=el=>{
+  const box=el.getBoundingClientRect();
+  let shift=0;
+  try{shift=new DOMMatrixReadOnly(getComputedStyle(el).transform).m42;}catch(e){}
+  return box.top+scrollY-shift;
+};
+const deckAnchors=()=>{
+  const out=[];
+  [...document.querySelectorAll(DECK_SEL)]
+    .map(el=>({el,y:Math.round(deckLayoutTop(el)),h:Math.round(el.getBoundingClientRect().height)}))
+    .sort((a,b)=>a.y-b.y)
+    .forEach(a=>{if(!out.length||a.y-out[out.length-1].y>90)out.push(a)});
+  return out;
+};
+function deckStep(dir){
+  if(deckBusy||!fsMode) return;
+  const anchors=deckAnchors(),cur=Math.round(scrollY),vh=innerHeight;
+  const max=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+  const gap=Math.min(80,vh*.08);
+  let y=null;
+  if(dir>0){
+    const next=anchors.find(a=>a.y>cur+gap);
+    // land on the next unit when it is close enough, otherwise move one screen
+    y=next&&next.y<=cur+vh*1.6?next.y:Math.min(cur+vh,max);
+  }else{
+    const back=anchors.filter(a=>a.y<cur-gap);
+    const prev=back.length?back[back.length-1]:null;
+    y=prev&&prev.y>=cur-vh*1.6?prev.y:Math.max(cur-vh,0);
+  }
+  y=Math.max(0,Math.min(y,max));
+  deckBusy=true;
+  const done=()=>{deckBusy=false;deckCool=performance.now()+350;};
+  if(lenis) lenis.scrollTo(y,{duration:1.05,easing:deckEase,force:true,onComplete:done});
+  else{scrollToPos(y,1.05);setTimeout(done,1050);}
+}
+const deckTo=y=>{deckBusy=true;const done=()=>{deckBusy=false};if(lenis) lenis.scrollTo(y,{duration:1.05,easing:deckEase,force:true,onComplete:done});else{scrollToPos(y,1.05);setTimeout(done,1050);}};
+// The timeline and the reflections are read, not flipped through: inside them
+// the wheel scrolls raw, with no glide and no momentum to carry on afterwards.
+const FREE_SEL='#timeline, #learnings';
+const freeSection=()=>{
+  const y=scrollY;
+  for(const el of document.querySelectorAll(FREE_SEL)){
+    const top=el.getBoundingClientRect().top+scrollY;
+    const bottom=top+el.offsetHeight;
+    if(y>=top-1&&y<=bottom-innerHeight+1) return {top:top,bottom:bottom};
+  }
+  return null;
+};
+// A move inside a section that is read rather than flipped through: raw
+// scrolling, and a clean hand-off to the next section at either end.
+const freeMove=delta=>{
+  const free=freeSection();
+  if(!free) return false;
+  const nextY=scrollY+delta;
+  if(nextY>free.bottom-innerHeight){ deckStep(1); return true; }
+  if(nextY<free.top){ deckStep(-1); return true; }
+  freeScroll(delta);
+  return true;
+};
+// Wheel and keys drive the deck while full screen is on.
+addEventListener('wheel',e=>{
+  if(!fsMode) return;
+  if(lb.classList.contains('open')) return;
+  const t=e.target;
+  if(t&&t.closest&&t.closest('[data-lenis-prevent]')) return;   // let the team picker scroll itself
+  e.preventDefault();
+  if(performance.now()<deckCool) return;        // a short pause after a move, so it lands
+  if(freeSection()){
+    deckAccum=0;
+    // a mouse notch is one screen, a trackpad gesture adds up to one screen:
+    // raw moves, no glide, but the section can actually be crossed
+    const step=Math.round(innerHeight*.85);
+    const d=wheelDelta(e);
+    freeAccum+=d;
+    if(Math.abs(d)>=40){ freeAccum=0; freeMove(Math.sign(d)*step); }
+    else if(Math.abs(freeAccum)>=innerHeight*.5){ const s=Math.sign(freeAccum); freeAccum=0; freeMove(s*step); }
+    else freeMove(d);
+    return;
+  }
+  if(deckBusy) return;                 // one move at a time: no runaway scrolling
+  deckAccum+=wheelDelta(e);
+  if(Math.abs(deckAccum)>=40){
+    const d=deckAccum>0?1:-1;deckAccum=0;
+    deckStep(d);
+  }
+},{passive:false,capture:true});
+// A raw move, used inside the sections that are read rather than flipped through.
+const freeScroll=delta=>{
+  const max=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+  const y=Math.max(0,Math.min(scrollY+delta,max));
+  scrollToPos(y,0);
+};
+addEventListener('keydown',e=>{
+  if(!fsMode||lb.classList.contains('open')) return;
+  const k=e.key;
+  if(k==='ArrowDown'||k==='ArrowUp'){
+    e.preventDefault();
+    const d=k==='ArrowDown'?1:-1;
+    if(!freeMove(d*Math.round(innerHeight*.25))) deckStep(d);
+  }
+  else if(k==='PageDown'||k==='PageUp'||k===' '||k==='Spacebar'){
+    e.preventDefault();
+    const d=(k==='PageUp')?-1:1;
+    if(!freeMove(d*Math.round(innerHeight*.85))) deckStep(d);
+  }
+  else if(k==='Home'){e.preventDefault();deckTo(0);}
+  else if(k==='End'){e.preventDefault();deckTo(document.documentElement.scrollHeight-innerHeight);}
+});
+
+let fsGuess=looksFullscreen();
+addEventListener('resize',()=>{
+  const g=looksFullscreen();
+  if(g!==fsGuess){fsGuess=g;setFsMode(g||apiFullscreen());}
+});
+addEventListener('keydown',e=>{
+  if(e.key.toLowerCase()==='f'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||'')){
+    e.preventDefault();toggleFullscreen();
+  }
+});
+
+// Media placeholders: photos and videos are added later, so empty slots keep
+// their shape instead of collapsing into broken image icons.
+function photoPlaceholder(img){
+  if(img.dataset.missing) return;
+  img.dataset.missing='1';
+  const src=img.getAttribute('src')||'';
+  const r=img.getBoundingClientRect();
+  const box=document.createElement('div');
+  box.className='media-missing '+(img.className||'');
+  box.innerHTML='<span>Photo placeholder</span><code>'+(src.split('/').pop()||'photo')+'</code>';
+  box.style.width='100%';
+  box.style.height=r.height>4?r.height+'px':'100%';
+  img.replaceWith(box);
+}
+function videoPlaceholder(v){
+  if(v.dataset.missing) return;
+  v.dataset.missing='1';
+  const s=v.querySelector('source');
+  const src=s?s.getAttribute('src'):'';
+  const box=document.createElement('div');
+  box.className='media-missing media-missing--over';
+  box.innerHTML='<span>Video placeholder</span><code>'+(src.split('/').pop()||'video')+'</code>';
+  const wrap=v.parentElement||v;
+  wrap.style.position='relative';
+  wrap.appendChild(box);
+}
+addEventListener('error',e=>{
+  const el=e.target;
+  if(!el||!el.tagName) return;
+  if(el.tagName==='IMG') photoPlaceholder(el);
+  else if(el.tagName==='VIDEO') videoPlaceholder(el);
+  else if(el.tagName==='SOURCE'&&el.parentElement&&el.parentElement.tagName==='VIDEO') videoPlaceholder(el.parentElement);
+},true);
+$('img[src]').forEach(img=>{if(img.complete&&!img.naturalWidth) photoPlaceholder(img);});
+
+// Preload photos and video posters once the page has loaded, so they don't pop in on scroll
+addEventListener('load',()=>{
+  const urls=new Set([...$('img[src^="media/"]'),...$('video[poster]')].map(el=>el.getAttribute('src')||el.getAttribute('poster')));
+  const go=()=>urls.forEach(u=>{const i=new Image();i.decoding='async';i.src=u});
+  'requestIdleCallback' in window?requestIdleCallback(go):setTimeout(go,200);
+});
+
+</script>
+</body>
+</html>
